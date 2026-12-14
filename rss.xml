@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>IGNITE</title>
+    <link>https://s-altachi.github.io/ignite/</link>
+    <description>Independent student-led coverage of business, enterprise, technology, agribusiness and careers in Kenya and beyond.</description>
+    <language>en-KE</language>
+    <atom:link href="https://s-altachi.github.io/ignite/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kenya’s economy is growing. Where are the better jobs?</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-growth-better-jobs.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-growth-better-jobs.html</guid>
+      <description>The World Bank put first-half growth at 5.2%. The larger challenge is turning that activity into work that pays reliably.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>Kenya’s November inflation reached 7.6%. What changed for businesses?</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-inflation-november-2026.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-inflation-november-2026.html</guid>
+      <description>The annual reading moved higher at the start of the holiday trading season, with food and transport among the pressures to watch.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>Kenya’s coffee auction volumes rose even as August prices cooled</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-coffee-auction-volume.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-coffee-auction-volume.html</guid>
+      <description>KNBS figures show a wider flow of coffee through auction, with a lower average price per kilogram than in July.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agribusiness</category>
+    </item>
+    <item>
+      <title>Erasmus Mundus applications run on course-specific deadlines</title>
+      <link>https://s-altachi.github.io/ignite/stories-erasmus-mundus-joint-masters.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-erasmus-mundus-joint-masters.html</guid>
+      <description>Many programmes accept applications from October to January. Kenyan applicants should check the individual consortium’s portal and scholarship track.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Opportunities</category>
+    </item>
+    <item>
+      <title>LoftyInc closes African startup fund at more than $60 million</title>
+      <link>https://s-altachi.github.io/ignite/stories-loftyinc-alpha-fund-african-startups.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-loftyinc-alpha-fund-african-startups.html</guid>
+      <description>The December announcement backs late-seed companies preparing for Series A. It also shows why the type of startup capital matters.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Entrepreneurship</category>
+    </item>
+    <item>
+      <title>Kenya’s active SIM count reached 88 million. What does it measure?</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-mobile-sim-growth.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-mobile-sim-growth.html</guid>
+      <description>The regulator’s latest fiscal-year report shows more connections. The numbers also explain why a mobile-first business needs to count people differently.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Technology &amp; Innovation</category>
+    </item>
+    <item>
+      <title>Kenya’s tea exports eased in August as auction volumes fell</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-tea-auction-volumes.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-tea-auction-volumes.html</guid>
+      <description>Export volume dropped from 65,800 tonnes in July to 49,900 tonnes in August, while the average auction price edged higher.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agribusiness</category>
+    </item>
+    <item>
+      <title>Central Bank keeps its policy rate at 8.75%</title>
+      <link>https://s-altachi.github.io/ignite/stories-central-bank-rate-december-2026.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-central-bank-rate-december-2026.html</guid>
+      <description>The December decision held the benchmark steady as inflation ran slightly above the target range.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>How Kenya can certify skills learned outside a classroom</title>
+      <link>https://s-altachi.github.io/ignite/stories-recognition-of-prior-learning.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-recognition-of-prior-learning.html</guid>
+      <description>Recognition of Prior Learning offers a route to assessment for people who gained skills at work, through training or independently.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Careers &amp; Employability</category>
+    </item>
+    <item>
+      <title>What Kenya’s AI strategy means for a firm buying its first system</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-ai-strategy-business.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-ai-strategy-business.html</guid>
+      <description>The national strategy sets a direction for infrastructure, governance and research. A small buyer can turn those priorities into practical questions.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Technology &amp; Innovation</category>
+    </item>
+    <item>
+      <title>Global food prices eased in November while staying above last year</title>
+      <link>https://s-altachi.github.io/ignite/stories-global-food-prices-november-2026.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-global-food-prices-november-2026.html</guid>
+      <description>FAO’s benchmark fell 1.3% from October. Kenyan buyers still need to account for exchange rates, shipping and local stocks.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agribusiness</category>
+    </item>
+    <item>
+      <title>Government tenders should be judged on whether small firms can deliver them</title>
+      <link>https://s-altachi.github.io/ignite/stories-better-government-contracts-for-small-firms.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-better-government-contracts-for-small-firms.html</guid>
+      <description>Procurement access expands the field of potential suppliers. Transparent specifications and dependable payment make that access more valuable.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Opinion &amp; Analysis</category>
+    </item>
+    <item>
+      <title>Google Summer of Code opens contributor applications in March 2027</title>
+      <link>https://s-altachi.github.io/ignite/stories-google-summer-of-code-2027.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-google-summer-of-code-2027.html</guid>
+      <description>Google’s calendar gives applicants from 15 to 30 March to submit a proposal. Organisations are due to be announced in February.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Opportunities</category>
+    </item>
+    <item>
+      <title>How buyer-initiated invoicing works for Kenya’s small suppliers</title>
+      <link>https://s-altachi.github.io/ignite/stories-etims-buyer-initiated-invoicing.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-etims-buyer-initiated-invoicing.html</guid>
+      <description>KRA’s eTIMS route for qualifying suppliers puts the purchaser in charge of issuing an electronic invoice on their behalf.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Entrepreneurship</category>
+    </item>
+    <item>
+      <title>A first cross-border sale needs more than a buyer</title>
+      <link>https://s-altachi.github.io/ignite/stories-east-africa-trade-small-exporters.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-east-africa-trade-small-exporters.html</guid>
+      <description>The East African Community offers a framework for regional trade. The work for a small exporter starts with the product and the route.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>The headline recovery in African tech funding hides two different markets</title>
+      <link>https://s-altachi.github.io/ignite/stories-african-tech-debt-equity.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-african-tech-debt-equity.html</guid>
+      <description>Partech’s 2025 report puts equity and debt on different trajectories. A founder needs to know which pool of capital fits the business.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Opinion &amp; Analysis</category>
+    </item>
+    <item>
+      <title>Kenya recorded 2.6 billion cyber threat events in a quarter. Read the label carefully.</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-cyber-threat-counts.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-cyber-threat-counts.html</guid>
+      <description>The Communications Authority reported more detections from July to September. An event count measures monitoring activity and exposure.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Technology &amp; Innovation</category>
+    </item>
+    <item>
+      <title>AI infrastructure demand is turning power into a buying decision</title>
+      <link>https://s-altachi.github.io/ignite/stories-data-centres-power-demand.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-data-centres-power-demand.html</guid>
+      <description>The IEA’s updated 2030 projection puts data-centre electricity use near 950 TWh worldwide. Local capacity will determine where that demand can be served.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Technology &amp; Innovation</category>
+    </item>
+    <item>
+      <title>IMF forecasts 4.5% growth for sub-Saharan Africa in 2026 and 2027</title>
+      <link>https://s-altachi.github.io/ignite/stories-imf-africa-growth-october-2026.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-imf-africa-growth-october-2026.html</guid>
+      <description>The October outlook builds in assumptions about energy flows, weather and access to finance.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Business &amp; Economy</category>
+    </item>
+    <item>
+      <title>One in five young people globally was outside work, education or training in 2025</title>
+      <link>https://s-altachi.github.io/ignite/stories-ilo-youth-work-and-training.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-ilo-youth-work-and-training.html</guid>
+      <description>The ILO says the rate reached 20%. It looks beyond people actively seeking paid work and exposes a much larger gender gap.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Careers &amp; Employability</category>
+    </item>
+    <item>
+      <title>Informal work is a large part of Kenya’s economy. Make the experience visible.</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-informal-work-records.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-informal-work-records.html</guid>
+      <description>KNBS counted 18.1 million people in the informal sector in 2025. A record of work can turn experience into evidence at a new job interview.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Careers &amp; Employability</category>
+    </item>
+    <item>
+      <title>World Bank Pioneers lists a January–February internship window</title>
+      <link>https://s-altachi.github.io/ignite/stories-world-bank-pioneers-internships.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-world-bank-pioneers-internships.html</guid>
+      <description>The paid programme has undergraduate and postgraduate pathways. Applicants should use the vacancy linked from the official page when postings open.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Opportunities</category>
+    </item>
+    <item>
+      <title>What a small-firm cluster can do for businesses that outgrow informal referrals</title>
+      <link>https://s-altachi.github.io/ignite/stories-kjet-enterprise-clusters.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kjet-enterprise-clusters.html</guid>
+      <description>Kenya’s Jobs and Economic Transformation project treats coordination between firms as part of the route to bigger markets.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Entrepreneurship</category>
+    </item>
+    <item>
+      <title>Sugarcane deliveries to Kenyan mills climbed in the first eight months</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-sugarcane-deliveries.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-sugarcane-deliveries.html</guid>
+      <description>The August dashboard puts year-to-date deliveries about 50% above 2025, even as volumes eased from July.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agribusiness</category>
+    </item>
+    <item>
+      <title>AGPO gives eligible small firms a route to reserved government tenders</title>
+      <link>https://s-altachi.github.io/ignite/stories-agpo-kenya-small-business-registration.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-agpo-kenya-small-business-registration.html</guid>
+      <description>Kenya’s Treasury provides registration guidance for enterprises owned by youth, women and persons with disabilities.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Opportunities</category>
+    </item>
+    <item>
+      <title>Before registering a Kenyan business name, decide how the firm will operate</title>
+      <link>https://s-altachi.github.io/ignite/stories-kenya-registering-a-business-name.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-kenya-registering-a-business-name.html</guid>
+      <description>The registry lists several types of registration. The choice shapes how partners, customers and paperwork will fit together.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Entrepreneurship</category>
+    </item>
+    <item>
+      <title>Horticulture’s export opportunity starts with the rejected box</title>
+      <link>https://s-altachi.github.io/ignite/stories-horticulture-export-quality.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-horticulture-export-quality.html</guid>
+      <description>KNBS’s agriculture report shows how a change in one horticulture line can move the national export figure.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agribusiness</category>
+    </item>
+    <item>
+      <title>Kenya’s FinAccess survey shows why opening an account is only the first measure</title>
+      <link>https://s-altachi.github.io/ignite/stories-finaccess-household-payments.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-finaccess-household-payments.html</guid>
+      <description>Formal access reached 84.8% in 2024. Daily use, reliability and the cost of moving money tell a different part of the story.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Technology &amp; Innovation</category>
+    </item>
+    <item>
+      <title>Farm dashboards become more useful when they can be matched to a local sale</title>
+      <link>https://s-altachi.github.io/ignite/stories-what-good-agri-data-can-do.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-what-good-agri-data-can-do.html</guid>
+      <description>National figures give traders a baseline. Quality grades, locations and purchase terms determine whether the benchmark fits a particular deal.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Opinion &amp; Analysis</category>
+    </item>
+    <item>
+      <title>Before taking a first contract, check how the work will be counted</title>
+      <link>https://s-altachi.github.io/ignite/stories-contracting-after-a-first-internship.html</link>
+      <guid>https://s-altachi.github.io/ignite/stories-contracting-after-a-first-internship.html</guid>
+      <description>Early-career workers can learn more from written deliverables, supervision and payment terms than from a promising title.</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Careers &amp; Employability</category>
+    </item>
+  </channel>
+</rss>

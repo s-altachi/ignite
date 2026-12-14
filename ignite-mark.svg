@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-label="IGNITE">
+  <rect width="64" height="64" rx="5" fill="#0a392f"/>
+  <path d="M34 7 18 28h12l-4 15 20-24H33l1-12Z" fill="#dfb976"/>
+  <path d="m34 33-9 12h-9v6h32v-6H34V33Z" fill="#f6f5ed"/>
+</svg>
