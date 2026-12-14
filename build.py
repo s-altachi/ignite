@@ -221,7 +221,7 @@ def byline(item):
     return f'<p class="byline"><span>{escape(item["byline"])}</span>{time_tag(item["date"])}<span>· {item["read"]} min read</span></p>'
 
 
-def story_card(item, use_picture=True, searchable=False):
+def story_card(item, use_picture=True, searchable=False, level=3):
     name = item['title']
     href = item['path']
     image = ''
@@ -231,7 +231,7 @@ def story_card(item, use_picture=True, searchable=False):
     if searchable:
         keywords = ' '.join((name, item['dek'], item['body'], SECTIONS[item['category']][0]))
         attributes = f' data-result data-category="{item["category"]}" data-keywords="{escape(keywords)}"'
-    return f'<article class="story-card"{attributes}>{image}<p class="kicker">{escape(kicker(item))}</p><h3>{link(name, href)}</h3><p class="dek">{escape(item["dek"])}</p>{byline(item)}</article>'
+    return f'<article class="story-card"{attributes}>{image}<p class="kicker">{escape(kicker(item))}</p><h{level}>{link(name, href)}</h{level}><p class="dek">{escape(item["dek"])}</p>{byline(item)}</article>'
 
 
 def brief(item, daily=False):
@@ -305,11 +305,11 @@ def magazine_page(edition):
 {heading(edition['title'], f"Cover date {date_label(edition['date'])} · {pages} pages", edition['edition'])}
 <section class="reader" data-reader data-pages="{pages}" data-page-base="{base}" aria-label="Online magazine reader">
 <div class="reader-controls">
-<div class="group" aria-label="Page navigation"><button data-action="prev" type="button" aria-label="Previous page">‹ Prev</button>
+<div class="group" role="group" aria-label="Page navigation"><button data-action="prev" type="button" aria-label="Previous page">Previous</button>
 <label for="page-number">Page</label><input data-page id="page-number" type="number" min="1" max="{pages}" value="1">
 <output for="page-number" data-page-status aria-live="polite">of {pages}</output>
 <button data-action="next" type="button" aria-label="Next page">Next ›</button></div>
-<div class="group" aria-label="Zoom"><button data-action="out" type="button" aria-label="Zoom out">−</button>
+<div class="group" role="group" aria-label="Zoom"><button data-action="out" type="button" aria-label="Zoom out">−</button>
 <output data-zoom-status aria-live="polite">100%</output>
 <button data-action="in" type="button" aria-label="Zoom in">+</button><button data-action="fit" type="button">Fit width</button></div>
 <div class="group"><button data-action="full" type="button" aria-pressed="false">Full screen</button>
@@ -354,7 +354,7 @@ def categories(articles):
     for slug, (label, short, detail) in SECTIONS.items():
         chosen = [item for item in articles if item['category'] == slug]
         body = f'''{breadcrumbs((label, ''))}{heading(label, detail)}
-<div class="story-grid category-stories">{''.join(story_card(item) for item in chosen)}</div>'''
+<div class="story-grid category-stories">{''.join(story_card(item, level=2) for item in chosen)}</div>'''
         pictured = next((item for item in chosen if item.get('image')), None)
         image = f'assets/media/{pictured["image"]}.webp' if pictured else 'assets/social.png'
         page(slug + '/', label, detail, body, active=slug + '/', og_image=image)
@@ -362,11 +362,11 @@ def categories(articles):
     body = f'''{breadcrumbs(('Search', ''))}{heading('Search IGNITE', 'Find stories by subject or section.')}
 <form class="search-form" role="search" aria-label="Search the publication" data-search>
 <label>Keywords<input type="search" name="q" placeholder="Coffee, AI, internships…"></label>
-<label>Section<select name="category"><option value="">All sections</option>{options}</select></label>
+<label for="search-section">Section<select id="search-section" name="category"><option value="">All sections</option>{options}</select></label>
 <button class="btn" type="submit">Search</button></form>
 <noscript><p>Search filters require JavaScript. All stories are listed below.</p></noscript>
 <p class="result-status" role="status" data-result-status>{len(articles)} stories</p>
-<div class="story-grid category-stories">{''.join(story_card(item, use_picture=False, searchable=True) for item in articles)}</div>'''
+<div class="story-grid category-stories">{''.join(story_card(item, use_picture=False, searchable=True, level=2) for item in articles)}</div>'''
     page('search/', 'Search', 'Search stories across IGNITE’s editorial desks.', body, active=None, noindex=True)
 
 

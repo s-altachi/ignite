@@ -58,8 +58,8 @@ h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; line-hei
 .hero { padding-block:29px 35px; display:grid; grid-template-columns:minmax(0,2.55fr) minmax(236px,1fr); gap:26px }
 .lead { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:24px; align-items:start }
 .lead h1 { font-size:clamp(2.06rem,4.07vw,4.05rem); letter-spacing:-.046em; margin-block:12px 13px }
-.lead a,.brief a,.story-card h3 a,.daily h3 a { text-decoration:none }
-.lead h1 a:hover,.story-card h3 a:hover,.brief h3 a:hover,.daily h3 a:hover { text-decoration:underline; text-decoration-thickness:1px }
+.lead a,.brief a,.story-card :is(h2,h3) a,.daily h3 a { text-decoration:none }
+.lead h1 a:hover,.story-card :is(h2,h3) a:hover,.brief h3 a:hover,.daily h3 a:hover { text-decoration:underline; text-decoration-thickness:1px }
 .lead .dek { font-size:.99rem; line-height:1.55 }
 .story-picture { width:100%; aspect-ratio:1.56; object-fit:cover; background:var(--soft) }
 .lead .story-picture { aspect-ratio:1.28; object-position:center; }
@@ -79,7 +79,7 @@ h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; line-hei
 .story-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px }
 .story-card { min-width:0; padding-bottom:15px; border-bottom:1px solid var(--line) }
 .story-card .story-picture { margin-bottom:12px }
-.story-card h3 { font-size:clamp(1.38rem,2.34vw,2.14rem); letter-spacing:-.03em; margin:6px 0 8px }
+.story-card :is(h2,h3) { font-size:clamp(1.38rem,2.34vw,2.14rem); letter-spacing:-.03em; margin:6px 0 8px }
 .dek { color:var(--muted); line-height:1.55 }
 .story-card .dek { font-size:.87rem }
 .bottom-grid { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(245px,1fr); gap:30px }
@@ -185,7 +185,7 @@ h1,h2,h3 { color:var(--ink); font-family:var(--serif); font-weight:700; line-hei
   .lead .story-picture { aspect-ratio:1.59 }
   .lead h1 { margin-block:7px 9px; font-size:clamp(2rem,9.8vw,2.9rem) }
   .briefs,.story-grid,.bottom-grid { grid-template-columns:1fr; gap:12px }
-  .story-card h3 { font-size:1.7rem }
+  .story-card :is(h2,h3) { font-size:1.7rem }
   .brief { padding:4px 0 10px }
   .mag-feature { grid-template-columns:100px minmax(0,1fr); padding-inline:14px; gap:15px }
   .mag-feature p:not(.kicker) { font-size:.83rem }
