@@ -1,0 +1,10 @@
+{
+  "title": "IGNITE Magazine",
+  "edition": "Volume 1, Issue 1",
+  "cover_date": "2027-01-11",
+  "description": "The inaugural print-style edition follows student enterprise, practical skills and the work of building a livelihood before and after graduation.",
+  "pdf": "assets/media/ignite-volume-1-issue-1.pdf",
+  "cover": "assets/media/issue-1-cover.webp",
+  "page_base": "assets/media/issue-1-",
+  "pages": 15
+}
